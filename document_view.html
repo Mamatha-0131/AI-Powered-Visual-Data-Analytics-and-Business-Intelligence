@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block page %}Document Preview{% endblock %}{% block content %}<h1>{{doc.filename}}</h1><section class="panel"><pre class="docbody">{{doc.extracted_text}}</pre></section><a href="{{url_for('documents')}}">← Back to documents</a>{% endblock %}

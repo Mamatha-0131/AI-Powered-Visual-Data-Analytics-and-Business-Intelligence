@@ -1,1 +1,1 @@
-# AI-Powered-Visual-Data-Analytics-and-Business-Intelligence
+Put PPE-trained YOLO weights here. Never commit large/private weights. Configure YOLO_MODEL_PATH in your terminal.

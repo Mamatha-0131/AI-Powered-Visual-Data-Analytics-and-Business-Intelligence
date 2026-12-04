@@ -1,0 +1,13 @@
+Flask>=3.0
+Werkzeug>=3.0
+ultralytics>=8.2
+opencv-python>=4.9
+pypdf>=4.2
+python-docx>=1.1
+scikit-learn>=1.4
+plotly>=5.20
+reportlab>=4.0
+sentence-transformers>=3.0
+openai>=1.30
+pytesseract>=0.3.10
+pdf2image>=1.17
